@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #222;
+    margin: 1.25rem;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+nav a {
+    display: inline-block;
+    margin: 0 0.75rem;
+    color: darkblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: darkred;
+}
+
+a:focus-visible {
+    outline: 2px solid darkblue;
+    outline-offset: 3px;
+}
+
+main {
+    width: 100%;
+    max-width: 60rem;
+    margin-inline: auto;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #999;
+    border-radius: 0.5rem;
+}
+
+#intro {
+    border-left: 4px solid darkblue;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 1rem;
+}
+
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    body {
+        margin: 0.75rem;
+    }
+
+    h1 {
+        font-size: 1.25rem; /* еквівалент 20px при базових 16px */
+    }
+
+    p, li {
+        font-size: 0.875rem; /* еквівалент 14px при базових 16px */
+    }
+
+    .card {
+        padding: 1rem;
+    }
+
+    nav a {
+        display: block;
+        margin: 0.4rem 0;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+        margin: 0;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .card {
+        border: none;
+        padding: 0.5rem 0;
+    }
+
+    a {
+        color: black;
+    }
+}
