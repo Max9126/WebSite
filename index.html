@@ -3,34 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Вебпрограмування — Лабораторна робота №2</title>
+    <title>Вебпрограмування — Лабораторна робота №3</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-<body>
+<body class="light-theme">
     <header>
         <h1>Вітаю у світі вебтехнологій!</h1>
         <nav aria-label="Основна навігація">
             <a href="#intro">Про сторінку</a>
             <a href="#topics">Основні теми</a>
+            <a href="#interactive">Інтерактивність</a>
             <a href="#links">Корисні ресурси</a>
         </nav>
+        <div class="theme-bar">
+            <button id="theme-toggle" type="button" aria-pressed="false">Змінити тему</button>
+        </div>
     </header>
 
     <main>
         <section id="intro" class="card">
             <h2>Про сторінку</h2>
-            <p>Ця навчальна сторінка створена в межах лабораторної роботи №2 для закріплення навичок роботи із семантичним HTML, зовнішніми стилями CSS та адаптивним дизайном.</p>
+            <p>Ця навчальна сторінка створена в межах лабораторної роботи №2 та розширена інтерактивними можливостями JavaScript у лабораторній роботі №3.</p>
             <img src="illustration.png" alt="Ілюстрація Firefox (c) Лиса">
         </section>
 
         <section id="topics" class="card">
             <h2>Основні теми роботи</h2>
             <ul>
-                <li>Семантичне структурування вмісту засобами HTML5.</li>
-                <li>Оформлення сторінки через зовнішній файл CSS.</li>
-                <li>Застосування блокової моделі (box model) та каскаду.</li>
-                <li>Адаптивність через медіа-запити (@media).</li>
+                <li>Обробка подій користувача (addEventListener, input, click, submit).</li>
+                <li>Маніпуляції з DOM (createElement, appendChild, textContent, innerHTML).</li>
+                <li>Перемикання тем оформлення та збереження вибору у localStorage.</li>
+                <li>Асинхронне завантаження HTML та JSON через Fetch API.</li>
             </ul>
+        </section>
+
+        <section id="interactive" class="card">
+            <h2>Інтерактивні блоки (ЛР №3)</h2>
+
+            <!-- 1. Персональне привітання -->
+            <div class="interactive-block">
+                <h3>Персональне привітання</h3>
+                <label for="visitor-name">Ім’я:</label>
+                <input id="visitor-name" type="text" placeholder="Введіть ваше ім’я">
+                <p id="greeting" aria-live="polite"></p>
+            </div>
+
+            <!-- 2. Форма додавання коментарів -->
+            <div class="interactive-block">
+                <h3>Список коментарів</h3>
+                <form id="comment-form">
+                    <label for="comment-author">Ім’я автора:</label>
+                    <input id="comment-author" name="author" type="text" required>
+
+                    <label for="comment-text">Коментар:</label>
+                    <textarea id="comment-text" name="comment" rows="3" required></textarea>
+
+                    <button type="submit">Додати</button>
+                </form>
+                <ul id="comments"></ul>
+            </div>
+
+            <!-- 3. Динамічне завантаження HTML -->
+            <div class="interactive-block">
+                <h3>Завантаження HTML-фрагмента</h3>
+                <button id="load-html" type="button">Завантажити HTML</button>
+                <p id="html-status" role="status"></p>
+                <div id="html-content"></div>
+            </div>
+
+            <!-- 4. Динамічне завантаження JSON -->
+            <div class="interactive-block">
+                <h3>Побудова списку з JSON</h3>
+                <button id="load-json" type="button">Завантажити JSON</button>
+                <p id="json-status" role="status"></p>
+                <ul id="json-content"></ul>
+            </div>
+        </section>
+
+        <section id="links" class="card">
+            <h2>Корисні ресурси</h2>
+            <p>Для перевірки та вивчення стандартів використано <a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API" target="_blank" rel="noopener">документацію MDN (Fetch API)</a> та <a href="https://validator.w3.org/" target="_blank" rel="noopener">валідатор W3C</a>.</p>
         </section>
     </main>
 
